@@ -2,11 +2,11 @@ body {
     background-color: black;
 }
 
-head {
+header {
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 3px soild blue;
+    border: 3px solid blue;
     color: brown;
     border-radius: 7px;
 }
@@ -16,8 +16,9 @@ head {
     justify-content: center;
     align-items: center;
     color: brown;
-    border: 3px soild blue;
+    border: 3px solid blue;
     border-radius: 7px;
+    gap: 20px;
 }
 
 .button {
@@ -26,6 +27,13 @@ head {
     align-items: center;
     color: brown;
     background-color: aqua;
-    border: 3px soild blue;
+    border: 3px solid blue;
     border-radius: 7px;
+}
+
+.box {
+    border: 3px solid blue;
+    border-radius: 7p;
+    padding: 20px;
+    margin: 10px;
 }
