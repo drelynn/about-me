@@ -1,0 +1,25 @@
+.body {
+    background-color: black;
+}
+
+.head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: brown;
+}
+
+.box-containers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: brown;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: brown;
+    background-color: aqua;
+}
