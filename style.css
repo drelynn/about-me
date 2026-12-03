@@ -13,33 +13,26 @@ header {
     margin-bottom: 20px;
 }
 
-.box-containers {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: brown;
-    border: 3px solid blue;
-    flex-wrap: wrap;
-    border-radius: 7px;
-    gap: 20px;
-}
 
 .button {
-    display: flex;
+    display: block;
     justify-content: center;
     align-items: center;
     color: brown;
     background-color: aqua;
     border: 3px solid blue;
     border-radius: 7px;
-    margin: 20px auto;
-    padding: 10px 20px;
+    margin: 20px auto 0;
+    padding: 15px 40px;
     cursor: pointer;
+    font-size: 20px;
 }
 
 .box {
+    flex: 1;
     border: 3px solid blue;
     border-radius: 7p;
     padding: 20px;
     text-align: center;
+    color: brown;
 }
